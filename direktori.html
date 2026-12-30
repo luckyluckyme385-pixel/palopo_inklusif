@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Direktori | Palopo Inklusif</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="direktori">
+<header><div class="wrap"><nav><img src="img/logo.svg" alt="Logo"><a href="index.html">Beranda</a><a href="direktori.html">Direktori</a><a href="instrumen-audit.html">Instrumen audit</a><a href="laporan-audit.html">Laporan audit</a></nav></div></header>
+<main class="wrap"><h1>Direktori fasilitas</h1><div class="filters"><input id="q" type="search" placeholder="Nama instansi" aria-label="Cari"><select id="kat" aria-label="Kategori"><option value="">Semua kategori</option></select><select id="kec" aria-label="Kecamatan"><option value="">Semua kecamatan</option></select></div><p id="count"></p><div id="map"></div><div class="scroll"><table><thead><tr><th>Instansi</th><th>Kategori</th><th>Kecamatan</th><th>Skor</th></tr></thead><tbody id="rows"></tbody></table></div></main>
+<footer><div class="wrap">Proyek 04, Kelompok 1. Tugas UAS Web Design.</div></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
